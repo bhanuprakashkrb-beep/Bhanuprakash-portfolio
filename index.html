@@ -137,7 +137,26 @@
     margin-top: 2rem;
   }
   footer a { color: var(--accent); text-decoration: none; }
-
+  /* Hero with Photo Layout */
+  .hero-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+  }
+  .hero-text {
+    flex: 1;
+    min-width: 280px;
+  }
+  .hero-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--accent);
+    box-shadow: 0 8px 24px rgba(56, 189, 248, 0.25);
+  }
   /* Responsive */
   @media (max-width: 640px) {
     .hero h1 { font-size: 2.1rem; }
@@ -164,13 +183,20 @@
 
   <!-- HERO -->
   <header class="hero">
-    <div class="badge">BE · Electronics &amp; Communication Engineering</div>
-    <h1>Hi, I'm <span>Bhanuprakash K R</span><br>ECE Engineering Student</h1>
-    <p>Final-year ECE student at Kalpataru Institute of Technology, Tiptur. I build IoT and embedded systems — from sensors and microcontrollers to cloud dashboards.</p>
-    <div class="buttons">
-      <a class="btn btn-primary" href="#projects">View Projects</a>
-      <a class="btn btn-outline" href="https://github.com/bhanuprakashkrb-beep" target="_blank">GitHub</a>
-      <a class="btn btn-outline" href="https://www.linkedin.com/in/bhanuprakash-k-r-a9b020300/" target="_blank">LinkedIn</a>
+    <div class="hero-layout">
+      <div class="hero-text">
+        <div class="badge">BE · Electronics &amp; Communication Engineering</div>
+        <h1>Hi, I'm <span>Bhanuprakash K R</span><br>ECE Engineering Student</h1>
+        <p>Final-year ECE student at Kalpataru Institute of Technology, Tiptur. I build IoT and embedded systems — from sensors and microcontrollers to cloud dashboards.</p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn btn-outline" href="https://github.com/bhanuprakashkrb-beep" target="_blank">GitHub</a>
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/bhanuprakash-k-r-a9b020300/" target="_blank">LinkedIn</a>
+        </div>
+      </div>
+      <div>
+        <img src="profile.jpg" alt="Bhanuprakash K R" class="hero-photo">
+      </div>
     </div>
   </header>
 
